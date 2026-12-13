@@ -2,7 +2,7 @@
 
 ## English
 
-**Public preview.** The Windows app is not available for download. This repository contains documentation, screenshots, and fictional samples.
+Get the free Windows x64 ZIP and SHA-256 from [GitHub Releases](https://github.com/jihoon993/OffsetWeave/releases/tag/v0.1.5-beta). See the [README](README.md) for the unsigned-beta notice.
 
 - Bundles Microsoft's .NET and Windows Desktop 10.0.16 servicing update. Runtime license and third-party notices are included under `runtime-notices/`.
 - Retains the English and Korean interfaces, positional compare and XOR, offset calculation, fixed-frame inspection, batch analysis and CSV export workflows.
@@ -11,7 +11,7 @@
 
 ## 한국어
 
-**공개 소개 자료입니다.** Windows 앱은 아직 다운로드할 수 없습니다. 이 저장소에서 문서, 화면 캡처, 가상 샘플을 볼 수 있습니다.
+[GitHub Releases](https://github.com/jihoon993/OffsetWeave/releases/tag/v0.1.5-beta)에서 무료 Windows x64 ZIP과 SHA-256을 확인할 수 있습니다. 미서명 베타 안내는 [README](README.ko.md)에서 확인할 수 있습니다.
 
 - Microsoft .NET 및 Windows Desktop 10.0.16 업데이트를 내장했습니다. 런타임 라이선스와 제3자 고지는 `runtime-notices/`에 있습니다.
 - 한국어와 영어 UI, 같은 위치의 바이트와 XOR 비교, 오프셋 계산, 고정 길이 프레임 검사, 배치 분석과 CSV 내보내기를 제공합니다.

@@ -1,30 +1,38 @@
 # OffsetWeave · v0.1.5 Beta
 
-[한국어](README.ko.md) · [Quick Start](QUICK_START.md#english) · [Release Notes](RELEASE_NOTES.md) · [Terms](TERMS.md#english) · [Privacy](PRIVACY.md#english) · [Support](SUPPORT.md#english)
+[한국어](README.ko.md) · [Quick Start](QUICK_START.md#english) · [Release Notes](RELEASE_NOTES.md#english)
 
-Published by **slowdrive** · [chlwlgns0330@gmail.com](mailto:chlwlgns0330@gmail.com) · Copyright © 2026 slowdrive
+**Find what changed in a binary file and jump to the exact byte.** OffsetWeave is an offline Windows desktop tool for analyzing saved firmware dumps, equipment logs, and telemetry frames.
 
-**Public preview.** This repository contains the product guide, screenshots, and fictional samples. The Windows app can available for download this link https://github.com/jihoon993/OffsetWeave/releases.
+[![Free download for Windows x64](assets/download-en.svg)](https://github.com/jihoon993/OffsetWeave/releases/tag/v0.1.5-beta)
 
-OffsetWeave is an offline Windows desktop tool for comparing binary captures from equipment and embedded systems. Find changed bytes and bits at the same offset, calculate field locations in fixed-length frames, and compare patterns across groups of captures.
+Windows 11 24H2 or later, x64 · ZIP with .NET and WPF included · English and Korean UI
 
-![OffsetWeave Binary Compare with the Bench Relay samples](screenshots/en-US/binary-compare.png)
+> **Unsigned beta.** Windows may show an unverified-publisher warning or block the app. If that happens, stop and contact [Support](SUPPORT.md#english).
 
-| Work area | What you can do |
+![OffsetWeave compares the fictional Bench Relay captures side by side and highlights changed bytes](screenshots/en-US/binary-compare.png)
+
+## What you can do
+
+| Work area | Typical use |
 | --- | --- |
-| Binary Compare | View HEX and ASCII side by side, jump between differences, inspect XOR bits, and export CSV. |
-| Offset Calculator | Convert HEX and decimal offsets, calculate a field's file position, and select it in the viewer. |
-| Frame Inspector | Decode fixed-length frames using your field layout, byte order, scaling, and tolerances. |
-| Batch Analysis | Compare byte and bit distributions in two groups and trace results to the original frames. |
+| **Binary Compare** | Compare a firmware readback with a reference dump. View HEX and ASCII side by side, inspect XOR bits, and export a CSV of differences. |
+| **Offset Calculator** | Convert HEX and decimal offsets, calculate the byte range of a field, and jump to it in the viewer. |
+| **Frame Inspector** | Decode a field in a recorded equipment frame using its layout, byte order, scaling, and tolerance. |
+| **Batch Analysis** | Compare byte and bit distributions in known-good and faulty captures and trace a difference back to its source frame. |
 
 [Offset Calculator](screenshots/en-US/offset-calculator.png) · [Frame Inspector](screenshots/en-US/frame-inspector.png) · [Batch Analysis](screenshots/en-US/batch-analysis.png)
 
-## Try the sample
+## Try it with the Bench Relay sample
 
-Use the two fictional files in [samples](samples/README.md). The pair has eight changed bytes. The first difference is at `0x03` with XOR `0x20`.
+Get the Windows x64 ZIP from Releases and check its SHA-256 there. Extract the full ZIP and open `FrameTrace.App.exe`. In **Binary Compare**, open `samples/bench-normal.bin` and `samples/bench-fault.bin`. Expect **eight changed bytes**, starting at `0x03` with XOR `0x20`. [Fictional samples](samples/README.md) · [Quick Start](QUICK_START.md#english)
 
-## Windows beta
+## Technical limits
 
-OffsetWeave v0.1.5 Beta targets Windows 11 x64. The [free-use terms](TERMS.md#english) allow personal and internal business use of a copy made available by the publisher.
+- Binary Compare matches bytes at the same numeric offset. Automatic insertion/deletion alignment is unsupported.
+- Frame Inspector and Batch Analysis use fixed-length frames with a user-specified layout.
+- Batch results describe the supplied samples. They do not establish the cause of a fault.
 
-OffsetWeave compares the same numeric byte offsets. It does not automatically align insertions and deletions. Batch rankings describe the supplied samples and do not diagnose causes.
+Free for personal and internal business use under the [Terms](TERMS.md#english). [Privacy](PRIVACY.md#english) · [Support](SUPPORT.md#english)
+
+Published by **slowdrive** · [chlwlgns0330@gmail.com](mailto:chlwlgns0330@gmail.com) · Copyright © 2026 slowdrive
