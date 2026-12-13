@@ -4,7 +4,7 @@
 
 Published by **slowdrive** · [chlwlgns0330@gmail.com](mailto:chlwlgns0330@gmail.com) · Copyright © 2026 slowdrive
 
-**Public preview.** This repository contains the product guide, screenshots, and fictional samples. The Windows app can available for download.
+**Public preview.** This repository contains the product guide, screenshots, and fictional samples. The Windows app can available for download this link https://github.com/jihoon993/OffsetWeave/releases.
 
 OffsetWeave is an offline Windows desktop tool for comparing binary captures from equipment and embedded systems. Find changed bytes and bits at the same offset, calculate field locations in fixed-length frames, and compare patterns across groups of captures.
 
